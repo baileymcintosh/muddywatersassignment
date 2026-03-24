@@ -1,0 +1,7 @@
+ticker,company,label,date,adjusted_close,source
+DLO,DLocal,baseline,2022-11-15,20.230612,Yahoo Finance via yfinance
+DLO,DLocal,report_day,2022-11-16,9.972301,Yahoo Finance via yfinance
+DLO,DLocal,four_weeks_later,2022-12-14,13.738131,Yahoo Finance via yfinance
+GOTU,GSX Techedu / Gaotu,baseline,2020-05-15,35.430000,Yahoo Finance via yfinance
+GOTU,GSX Techedu / Gaotu,report_day,2020-05-18,32.840000,Yahoo Finance via yfinance
+GOTU,GSX Techedu / Gaotu,four_weeks_later,2020-06-15,52.000000,Yahoo Finance via yfinance

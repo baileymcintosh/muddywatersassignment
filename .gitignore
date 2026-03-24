@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# Scratch files created while extracting/report-reading locally
+MW_*.txt
+MW_GSX_05182020.pdf
